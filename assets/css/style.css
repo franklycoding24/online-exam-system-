@@ -1,0 +1,50 @@
+/* =====================================
+GENERAL SYSTEM CSS
+===================================== */
+
+
+body{
+
+font-family:
+'Segoe UI',
+sans-serif;
+
+background:#f8fafc;
+
+}
+
+
+
+.auth-card{
+
+border-radius:20px;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.1);
+
+}
+
+
+
+.auth-logo{
+
+font-size:40px;
+
+color:#2563eb;
+
+}
+
+
+
+.btn{
+
+transition:.3s;
+
+}
+
+
+.btn:hover{
+
+transform:translateY(-2px);
+
+}

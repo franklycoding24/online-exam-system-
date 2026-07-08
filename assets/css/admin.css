@@ -1,0 +1,712 @@
+/* =====================================================
+   ONLINE EXAM SYSTEM
+   ADMIN PANEL CSS
+===================================================== */
+
+
+/* ================= GLOBAL ================= */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Segoe UI', Arial, sans-serif;
+
+    background:#f4f6f9;
+
+    color:#333;
+
+}
+
+
+
+/* ================= LAYOUT ================= */
+
+
+.wrapper{
+
+    min-height:100vh;
+
+}
+
+
+.main-content{
+
+    margin-left:260px;
+
+    padding:95px 25px 25px;
+
+    width:calc(100% - 260px);
+
+}
+
+
+
+/* ================= NAVBAR ================= */
+
+
+.admin-navbar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:70px;
+
+    background:white!important;
+
+    box-shadow:
+    0 3px 15px rgba(0,0,0,.1);
+
+    z-index:1100;
+
+}
+
+
+
+.navbar-brand{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#1e3a8a!important;
+
+}
+
+
+
+.sidebar-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    width:45px;
+
+    height:40px;
+
+    border-radius:10px;
+
+}
+
+
+
+.sidebar-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+.admin-profile{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:10px 16px;
+
+}
+
+
+
+.admin-profile:hover{
+
+    background:#1d4ed8;
+
+    color:white;
+
+}
+
+
+
+
+.dropdown-menu{
+
+    border:none;
+
+    border-radius:12px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+/* ================= SIDEBAR ================= */
+
+
+.sidebar{
+
+    position:fixed;
+
+    top:70px;
+
+    left:0;
+
+    width:260px;
+
+    height:calc(100vh - 70px);
+
+    background:#111827;
+
+    padding-top:20px;
+
+    overflow-y:auto;
+
+}
+
+
+
+.sidebar h4{
+
+    color:white;
+
+    font-weight:700;
+
+}
+
+
+
+.sidebar hr{
+
+    border-color:
+    rgba(255,255,255,.2);
+
+}
+
+
+
+.sidebar a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px 25px;
+
+    color:#dbeafe;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+
+
+.sidebar a i{
+
+    width:20px;
+
+}
+
+
+
+.sidebar a:hover,
+.sidebar a.active{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+/* scrollbar */
+
+
+.sidebar::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+
+.sidebar::-webkit-scrollbar-thumb{
+
+    background:#64748b;
+
+}
+
+
+
+/* ================= CARDS ================= */
+
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+    transition:.3s;
+
+}
+
+
+
+.card-header{
+
+    background:white;
+
+    font-weight:700;
+
+}
+
+
+
+/* ================= DASHBOARD ================= */
+
+
+.dashboard-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+.card-icon{
+
+    width:65px;
+
+    height:65px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:15px;
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+
+
+.dashboard-card h2{
+
+    font-size:35px;
+
+    font-weight:700;
+
+}
+
+
+
+.dashboard-card h6{
+
+    color:#64748b;
+
+}
+
+
+
+.dashboard-panel{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+.panel-title{
+
+    font-weight:700;
+
+    font-size:18px;
+
+}
+
+
+
+.chart-area{
+
+    height:350px;
+
+}
+
+
+
+.pass-rate{
+
+    text-align:center;
+
+}
+
+
+
+.pass-rate h1{
+
+    font-size:55px;
+
+    color:#2563eb;
+
+}
+
+
+
+/* ================= PAGE HEADER ================= */
+
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.page-header h2{
+
+    font-weight:700;
+
+    color:#1e293b;
+
+}
+
+
+
+/* ================= TABLES ================= */
+
+
+.table{
+
+    background:white;
+
+    white-space:nowrap;
+
+}
+
+
+
+.table thead{
+
+    background:#1e3a8a;
+
+    color:white;
+
+}
+
+
+
+.table th{
+
+    padding:15px;
+
+}
+
+
+
+.table td{
+
+    vertical-align:middle;
+
+}
+
+
+
+.table-responsive{
+
+    overflow-x:auto;
+
+}
+
+
+
+/* ================= BUTTONS ================= */
+
+
+.btn{
+
+    border-radius:8px;
+
+    padding:8px 16px;
+
+    font-weight:500;
+
+}
+
+
+
+.btn-primary{
+
+    background:#2563eb;
+
+    border:none;
+
+}
+
+
+
+.btn-success{
+
+    background:#16a34a;
+
+}
+
+
+
+.btn-warning{
+
+    background:#f59e0b;
+
+    color:white;
+
+}
+
+
+
+.btn-danger{
+
+    background:#dc2626;
+
+}
+
+
+
+/* ================= FORMS ================= */
+
+
+.form-control,
+.form-select{
+
+    padding:12px;
+
+    border-radius:10px;
+
+}
+
+
+
+.form-control:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:
+    0 0 0 .2rem rgba(37,99,235,.15);
+
+}
+
+
+
+/* ================= FOOTER ================= */
+
+
+.admin-footer{
+
+    margin-left:260px;
+
+    background:white;
+
+    padding:20px;
+
+    border-top:1px solid #ddd;
+
+}
+
+
+
+.footer-content{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:#64748b;
+
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+@media(max-width:992px){
+
+
+.sidebar{
+
+    left:-260px;
+
+}
+
+
+.sidebar.active{
+
+    left:0;
+
+}
+
+
+.main-content{
+
+    margin-left:0;
+
+    width:100%;
+
+}
+
+
+
+.admin-footer{
+
+    margin-left:0;
+
+}
+
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+.system-name{
+
+    display:none;
+
+}
+
+
+
+.admin-text{
+
+    display:none;
+
+}
+
+
+
+.page-header{
+
+    flex-direction:column;
+
+    align-items:stretch;
+
+    gap:15px;
+
+}
+
+
+
+.page-header .btn{
+
+    width:100%;
+
+}
+
+
+
+.dashboard-card{
+
+    margin-bottom:15px;
+
+}
+
+
+}
+
+
+
+
+@media(max-width:480px){
+
+
+.admin-navbar{
+
+    height:60px;
+
+}
+
+
+.sidebar{
+
+    width:230px;
+
+}
+
+
+.main-content{
+
+    padding:85px 15px 20px;
+
+}
+
+
+.navbar-brand{
+
+    font-size:16px;
+
+}
+
+
+}
