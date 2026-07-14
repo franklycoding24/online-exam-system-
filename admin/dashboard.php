@@ -1,7 +1,8 @@
 <?php
 
-require_once "../includes/admin_auth.php";
-require_once "../includes/functions.php";
+require_once '../config/config.php';
+require_once '../config/includes/admin_auth.php';
+require_once "../config/includes/functions.php";
 
 
 $page_title="Admin Dashboard";
@@ -20,11 +21,11 @@ $passRate = getPassRate();
 
 
 
-include "../includes/header.php";
+include "../config/includes/header.php";
 
-include "../includes/navbar.php";
+include "../config/includes/navbar.php";
 
-include "../includes/sidebar.php";
+include "../config/includes/sidebar.php";
 
 ?>
 
@@ -335,6 +336,6 @@ Exam Performance
 
 <?php
 
-include "../includes/footer.php";
+include'../includes/footer.php';
 
 ?>

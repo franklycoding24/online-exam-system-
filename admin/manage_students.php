@@ -1,6 +1,6 @@
 <?php
 
-require_once "../includes/admin_auth.php";
+require_once($_SERVER['DOCUMENT_ROOT'] . '/online_exam_system/includes/admin_auth.php');
 require_once "../config/config.php";
 
 
@@ -9,7 +9,7 @@ $page_title="Manage Students";
 
 include "../includes/header.php";
 include "../includes/navbar.php";
-include "../includes/sidebar.php";
+include($_SERVER['DOCUMENT_ROOT'] . '/online_exam_system/includes/sidebar.php');
 
 
 
